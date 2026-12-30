@@ -447,7 +447,7 @@ void app_main(void)
     // task 1: Motor Controlling
     xTaskCreate(f_move_forward, "Motor Control", 2048, NULL, 1, NULL);
 
-    // task 1: Motor Controlling
+    // task 2: oled display animation
     xTaskCreate(f_eye_animation, "Robo Eye", 2084, NULL, 2, NULL);
 }
 
